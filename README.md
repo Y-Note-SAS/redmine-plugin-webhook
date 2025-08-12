@@ -4,11 +4,11 @@ A plugin for Redmine which makes callback requests to specified URL when issue c
 
 ## Requirements
 
-- Redmine 3.4+
+- Redmine 6
 - [Relevant ruby and rails versions](http://www.redmine.org/projects/redmine/wiki/redmineinstall)
 - This plugin does not have any other dependencies
 
-**Note**: this plugin was tested with Redmine 3.4.4 and 3.4.8
+**Note**: this plugin was tested with Redmine 6 and Rails 7 and Ruby 3.3
 
 ## Installation
 
